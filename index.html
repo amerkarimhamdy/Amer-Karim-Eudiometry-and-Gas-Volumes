@@ -115,7 +115,7 @@ footer{text-align:center;color:var(--dim);font-size:.82rem;padding:8px 16px 30px
 
   function showEq() {
     var key = $('reaction').value;
-    $('eq').textContent = 'المعادلة: ' + Eudiometry.REACTIONS[key].equation;
+    $('eq').innerHTML = 'المعادلة: <span class="ltr">' + Eudiometry.REACTIONS[key].equation + '</span>';
   }
 
   function runOne() {
