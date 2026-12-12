@@ -1,0 +1,19 @@
+{
+  "name": "amer-karim-eudiometry-and-gas-volumes",
+  "version": "1.0.0",
+  "description": "Gay-Lussac combining volumes of gases: the volumes that react and are produced, the contraction of the mixture and the gas that runs out first - an Arabic chemistry study tool",
+  "main": "lib.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "chemistry",
+    "gases",
+    "eudiometry",
+    "volumes",
+    "arabic",
+    "thanawiya"
+  ],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
